@@ -1,0 +1,26 @@
+{
+  "name": "inquiro-crm",
+  "version": "1.0.0",
+  "description": "Inquiro – Client Inquiry & Management System (React.js + Node.js + MySQL)",
+  "private": true,
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test",
+    "seed": "npm --prefix backend run seed"
+  },
+  "keywords": [
+    "crm",
+    "client-inquiry",
+    "react",
+    "vite",
+    "nodejs",
+    "express",
+    "mysql",
+    "tailwind"
+  ],
+  "author": "Inquiro Development Team",
+  "license": "ISC"
+}
